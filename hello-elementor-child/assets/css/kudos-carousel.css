@@ -1,0 +1,14 @@
+.carousel { width: 100%; margin: auto; overflow: hidden; }
+.slides { display: flex; transition: transform 0.5s ease; }
+.slide { min-width: 100%; box-sizing: border-box; padding: 0 10px; }
+.controls { width: 100%; display: flex; flex-direction: column; align-items: center; /* center the dot row */ }
+.dots {display: flex;gap: 8px;margin-bottom: 8px;}
+.dot {width: 12px;height: 12px;background: #ccc;border-radius: 50%;cursor: pointer;}
+.dot.active {background: #333;}
+.arrows {width: 100%; display: flex; justify-content: flex-end; gap: 10px;}
+.arrow::before { content: ''; display: inline-block; width: 20px; text-align: center; margin-right: 8px; font-size: 16px; }
+.prev::before { content: "\2190";font-size: 25px; }
+.next::before { content: "\2192";font-size: 25px; }
+.arrow { background: #eee; border: 1px solid #ccc; padding: 6px 12px; cursor: pointer; border-radius: 4px; }
+.arrowline{cursor: pointer;}
+.arrow:hover {background: #ddd;}
